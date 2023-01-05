@@ -23,3 +23,14 @@
 | 第十六週 | 12月21日 | [課程直播](https://www.facebook.com/watch/live/?ref=watch_permalink&v=1325071584923408) | 期末總結 |
 | 第十七週 | 12月28日 | 期中期末作業現場繳交時間 |  |
 | 第十八週 | 2023年1月4日 | 期中期末作業現場繳交時間 |  |
+
+## 平時小作業
+[習題1](https://github.com/Vialbum/alg111a/wiki/%E7%BF%92%E9%A1%8C%E4%B8%80)
+
+[習題2](https://github.com/Vialbum/alg111a/wiki/%E7%BF%92%E9%A1%8C%E4%BA%8C)
+
+## 期中作業
+[期中](https://github.com/Vialbum/alg111a/wiki/%E6%9C%9F%E4%B8%AD%E5%A0%B1%E5%91%8A)
+
+## 期末作業
+[期末](https://github.com/Vialbum/alg111a/wiki/%E6%9C%9F%E6%9C%AB%E5%A0%B1%E5%91%8A)
